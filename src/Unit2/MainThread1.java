@@ -6,6 +6,8 @@ public class MainThread1 {
         Thread2 th2=new Thread2();
         th.start();
         th2.start();
+        th.setPriority(Thread.MIN_PRIORITY);
+        th2.setPriority(Thread.MAX_PRIORITY);
 //        System.out.println(th.getName());
 //        th.setName("Thread1");
 //        System.out.println(th.getName());
