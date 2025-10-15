@@ -5,5 +5,7 @@ public class MyFunctionalMain {
         MethodReference methodReference = new MethodReference();
         Sayable sayable = methodReference::saySomething;
         sayable.say();
+        sayable.sayMore();
+        Sayable.sayLess();
     }
 }
